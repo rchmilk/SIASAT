@@ -132,7 +132,6 @@ Status: 200, 201, 204, 401, 403, 404, 422.
 
 ## Pengujian
 
-- Hasil pengujian kriteria penerimaan: [`docs/HASIL_PENGUJIAN.md`](docs/HASIL_PENGUJIAN.md)
 - Pemeriksaan cepat backend: `cd backend && php artisan route:list --path=api`
 - Build frontend: `cd frontend && npm run build`
 
