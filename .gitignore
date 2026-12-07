@@ -1,12 +1,21 @@
-# IDE / editor
-.idea/
-.vscode/
-*.iml
+# Dependensi
+backend/vendor/
+frontend/node_modules/
 
-# OS
-.DS_Store
-Thumbs.db
-desktop.ini
+# Konfigurasi rahasia
+backend/.env
+frontend/.env
 
-# Logs
+# Hasil build & cache
+frontend/dist/
+backend/storage/*.key
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/bootstrap/cache/*.php
+backend/public/storage
+
+# Berkas sementara
+/tmp/
 *.log
